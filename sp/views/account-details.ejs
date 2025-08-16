@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title><%= account.username %> - Account Details</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container small">
+    <h2>🔐 Account Details</h2>
+
+    <div class="details">
+      <p><strong>👤 Username:</strong> <%= account.username %></p>
+      <p><strong>📧 Login:</strong> <%= account.login %></p>
+      <p><strong>🔑 Password:</strong> <%= account.password %></p>
+    </div>
+
+    <button onclick="window.history.back()">⬅ Back</button>
+  </div>
+</body>
+</html>

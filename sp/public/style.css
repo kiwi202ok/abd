@@ -1,0 +1,183 @@
+/* Umumiy style */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #3a0ca3, #4361ee, #4cc9f0);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Kartochka */
+.container {
+  background: rgba(10, 15, 50, 0.9);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  width: 90%;
+  max-width: 450px;
+  color: white;
+}
+
+/* Sarlavha */
+h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Inputlar */
+input {
+  width: 80%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  text-align: center;
+}
+
+/* Tugmalar */
+button, .btn-link {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(90deg, #00b4d8, #0077b6);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+button:hover, .btn-link:hover {
+  background: linear-gradient(90deg, #0096c7, #023e8a);
+  transform: scale(1.05);
+}
+
+/* Link (underline olinadi) */
+a {
+  text-decoration: none;
+  color: #00b4d8;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Akkauntlar ro‘yxati */
+.account-list {
+  list-style: none; /* nuqta olib tashlandi */
+  padding: 0;
+  margin: 0;
+}
+
+.account-list li {
+  margin: 12px 0;
+  list-style: none;
+}
+
+.account-list a {
+  text-decoration: none;
+  color: #90e0ef;
+  font-size: 18px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.account-list a:hover {
+  color: #ffb703;
+}
+
+
+/* 🌄 Orqa fon (yumshoq gradient) */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 📦 Karta (asosiy blok) */
+.container {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  width: 90%;
+  max-width: 420px;
+}
+
+.container.small {
+  max-width: 400px;
+  padding: 25px;
+}
+
+/* 📝 Sarlavhalar */
+h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  color: #fff;
+}
+
+/* 🔑 Account details (faqat katta yozuv) */
+.details {
+  text-align: left;
+  margin-top: 15px;
+}
+
+.details p {
+  font-size: 20px;
+  margin: 15px 0;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #f1f1f1;
+}
+
+/* 🎛️ Tugmalar */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #0072ff, #00c6ff);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+}
+
+/* 📱 Mobil moslashuv */
+@media (max-width: 480px) {
+  .container {
+    padding: 20px;
+  }
+  .details p {
+    font-size: 18px;
+  }
+  h2 {
+    font-size: 20px;
+  }
+  button {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
