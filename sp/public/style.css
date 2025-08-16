@@ -55,6 +55,10 @@ button, .btn-link {
   transition: 0.3s ease;
 }
 
+ul{
+  list-style: none;
+}
+
 button:hover, .btn-link:hover {
   background: linear-gradient(90deg, #0096c7, #023e8a);
   transform: scale(1.05);
